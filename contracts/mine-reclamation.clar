@@ -1,4 +1,4 @@
-;;
+;; Mine Reclamation and Restoration Contract
 ;; Manages rehabilitation of abandoned mining sites and environmental cleanup
 
 ;; Constants
